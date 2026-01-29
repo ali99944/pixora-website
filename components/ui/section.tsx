@@ -4,13 +4,13 @@ interface SectionProps {
   children: React.ReactNode;
   id?: string;
   className?: string;
-  background?: 'white' | 'gray';
+  background?: 'white' | 'dark';
 }
 
 export const Section = ({ children, id, className = "", background = 'white' }: SectionProps) => {
-  const bgClass = background === 'white' ? 'bg-background' : 'bg-surface';
+  const bgClass = background === 'white' ? 'bg-background' : 'bg-surface-dark';
   return (
-    <section id={id} className={`py-20 md:py-28 border-b border-border ${bgClass} ${className}`}>
+    <section id={id} className={`py-20 md:py-28  ${bgClass} ${className}`}>
       {children}
     </section>
   );

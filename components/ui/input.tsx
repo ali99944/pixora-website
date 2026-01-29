@@ -9,7 +9,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
   ({ className = "", prefix, suffix, ...props }, ref) => {
     return (
       <div className={`
-        group flex items-center w-full bg-white border border-border rounded-sm
+        group flex items-center w-full bg-white border border-border-dark rounded-sm
         focus-within:border-primary focus-within:ring-1 focus-within:ring-primary
         transition-all duration-200 ease-in-out
         ${props.disabled ? 'opacity-50 cursor-not-allowed bg-slate-50' : ''}
@@ -17,7 +17,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
       `}>
         {/* Prefix Slot */}
         {prefix && (
-          <div className="pl-3 pr-2 text-muted select-none flex items-center justify-center">
+          <div className="pl-3 pr-2 text-text select-none flex items-center justify-center">
             {prefix}
           </div>
         )}
@@ -25,8 +25,8 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
         <input
           ref={ref}
           className="
-            flex-1 w-full bg-transparent border-0 py-2 px-3
-            text-sm text-foreground placeholder:text-muted/50
+            flex-1 w-full bg-transparent border-0 py-2.5 px-3
+            text-sm text-slate-900 placeholder:text-slate-400
             focus:ring-0 focus:outline-none
           "
           {...props}
@@ -34,7 +34,7 @@ export const Input = forwardRef<HTMLInputElement, InputProps>(
 
         {/* Suffix Slot */}
         {suffix && (
-          <div className="pr-3 pl-2 text-muted select-none flex items-center justify-center">
+          <div className="pr-3 pl-2 text-slate-400 select-none flex items-center justify-center">
             {suffix}
           </div>
         )}

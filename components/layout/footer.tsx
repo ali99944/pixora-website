@@ -1,5 +1,6 @@
 import Image from 'next/image';
 import { Container } from '../ui/container';
+import Link from 'next/link';
 
 export const Footer = () => (
   <footer className="bg-surface border-t border-border pt-20 pb-10">
@@ -7,14 +8,16 @@ export const Footer = () => (
       <div className="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
         <div className="col-span-1 md:col-span-1">
           <div className="flex items-center gap-2 mb-4">
-            <div className="relative w-34 h-8">
-               <Image 
-                 src="/images/logo.png" 
-                 alt="Pixora Logo" 
-                 fill 
-                 className="object-cover"
-               />
-            </div>
+            <Link href='/'>
+              <div className="relative w-34 h-8">
+                <Image 
+                  src="/images/logo_dark.png" 
+                  alt="Pixora Logo" 
+                  fill 
+                  className="object-cover"
+                />
+              </div>
+            </Link>
           </div>
           <p className="text-sm text-muted leading-relaxed">
             Premium software engineering &<br /> digital systems development.

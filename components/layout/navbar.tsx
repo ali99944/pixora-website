@@ -40,7 +40,7 @@ export const Navbar = () => {
   }[lang];
 
   return (
-    <nav className="fixed top-0 w-full z-50 bg-surface backdrop-blur-sm border-b border-border">
+    <nav className="fixed top-0 w-full z-50 bg-[#262e3f]">
       <Container>
         <div className="h-16 flex items-center justify-between">
           {/* Logo */}
@@ -48,7 +48,7 @@ export const Navbar = () => {
             <div className="flex items-center gap-2">
               <div className="relative w-34 h-8">
                 <Image
-                  src="/images/logo.png"
+                  src="/images/logo_light.png"
                   alt="Pixora Logo"
                   fill
                   className="object-cover"
@@ -59,14 +59,14 @@ export const Navbar = () => {
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-8 uppercase">
-            <Link href="/#engineering" className="text-sm font-medium text-muted hover:text-primary transition-colors">{t.engineering}</Link>
-            <Link href="/#solutions" className="text-sm font-medium text-muted hover:text-primary transition-colors">{t.solutions}</Link>
-            <Link href="/#deevrise" className="text-sm font-medium text-muted hover:text-primary transition-colors">{t.community}</Link>
-            <Link href="/about" className="text-sm font-medium text-muted hover:text-primary transition-colors">{t.about}</Link>
+            <Link href="/#engineering" className="text-sm font-medium text-muted-light hover:text-primary transition-colors">{t.engineering}</Link>
+            <Link href="/#solutions" className="text-sm font-medium text-muted-light hover:text-primary transition-colors">{t.solutions}</Link>
+            <Link href="/#deevrise" className="text-sm font-medium text-muted-light hover:text-primary transition-colors">{t.community}</Link>
+            <Link href="/about" className="text-sm font-medium text-muted-light hover:text-primary transition-colors">{t.about}</Link>
 
             <button
               onClick={toggleLanguage}
-              className="flex items-center gap-1.5 text-sm font-medium text-muted hover:text-primary transition-colors cursor-pointer"
+              className="flex items-center gap-1.5 text-sm font-medium text-muted-light hover:text-primary transition-colors cursor-pointer"
               aria-label="Switch Language"
             >
               <Globe className="w-4 h-4" />
@@ -74,7 +74,7 @@ export const Navbar = () => {
             </button>
 
             <Link href="/contact">
-              <Button variant="primary" className="ml-2">{t.contact}</Button>
+              <Button variant="solid" className="ml-2">{t.contact}</Button>
             </Link>
           </div>
 
@@ -102,7 +102,7 @@ export const Navbar = () => {
           </button>
 
           <Link href="/contact" onClick={() => setIsOpen(false)}>
-            <Button variant="primary" className="w-full">{t.contact}</Button>
+            <Button className="w-full">{t.contact}</Button>
           </Link>
         </div>
       )}

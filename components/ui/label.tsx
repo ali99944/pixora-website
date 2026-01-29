@@ -7,7 +7,7 @@ interface LabelProps extends React.LabelHTMLAttributes<HTMLLabelElement> {
 export const Label = ({ children, className = "", ...props }: LabelProps) => {
   return (
     <label 
-      className={`block text-xs font-bold uppercase tracking-wider text-muted mb-2 ${className}`}
+      className={`block text-xs font-bold uppercase tracking-wider text-text mb-2 ${className}`}
       {...props}
     >
       {children}

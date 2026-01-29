@@ -10,7 +10,7 @@ const products = [
 ];
 
 export const DigitalProducts = () => (
-  <Section id="digital" background="gray">
+  <Section id="digital" background="dark">
     <Container>
       <div className="grid lg:grid-cols-2 gap-12 items-center">
         <div>

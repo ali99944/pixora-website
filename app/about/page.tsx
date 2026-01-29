@@ -20,11 +20,11 @@ export default function AboutPage() {
                 <Container className="relative z-10">
                     <div className="max-w-4xl">
                         <Badge className="mb-6">Who We Are</Badge>
-                        <h1 className="text-5xl md:text-6xl font-bold tracking-tight text-foreground mb-8 leading-[1.1]">
+                        <h1 className="text-4xl md:text-5xl font-bold tracking-tight text-foreground mb-8 leading-[1.1]">
                             Engineers of the <br />
                             <span className="text-primary">Digital Future.</span>
                         </h1>
-                        <p className="text-xl md:text-2xl text-muted max-w-2xl leading-relaxed">
+                        <p className="text-lg md:text-xl text-muted max-w-2xl leading-relaxed">
                             Pixora is a premium software engineering firm dedicated to building robust, scalable, and beautiful digital infrastructure for ambitious businesses.
                         </p>
                     </div>
@@ -126,9 +126,9 @@ export default function AboutPage() {
 
 function ValueCard({ icon: Icon, title, desc }: { icon: any, title: string, desc: string }) {
     return (
-        <Container variant='surface' className="p-6  hover:border-primary/50 hover:bg-surface transition-all duration-300 group">
-            <div className="w-12 h-12 bg-primary/5 rounded flex items-center justify-center mb-4 group-hover:bg-primary/10 transition-colors">
-                <Icon className="w-6 h-6 text-primary" />
+        <Container variant='surface' className="p-6 rounded-2xl  transition-all duration-300 group">
+            <div className="w-12 h-12 bg-primary rounded-xl flex items-center justify-center mb-4 transition-colors">
+                <Icon className="w-6 h-6 text-primary-foreground" />
             </div>
             <h3 className="text-xl font-bold text-foreground mb-2 uppercase">{title}</h3>
             <p className="text-sm text-muted leading-relaxed">{desc}</p>

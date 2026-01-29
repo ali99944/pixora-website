@@ -2,6 +2,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Container } from "@/components/ui/container";
 import { SystemVisual } from "./system_visual";
+import { ArrowRight, Layout, Phone } from "lucide-react";
 
 const stats = [
   { value: "99.9%", label: "Uptime Guarantee" },
@@ -24,8 +25,8 @@ export const Hero = () => (
       </p>
       
       <div className="flex items-center justify-center gap-4 mb-12">
-        <Button variant="primary" icon>Start a Project</Button>
-        <Button variant="outline">Our Tech Stack</Button>
+        <Button variant="solid" size='md' startIcon={<Layout className="w-4 h-4" />}>See our projects</Button>
+        <Button variant="outline" size='md' color="primary" startIcon={<Phone className="w-4 h-4" />}>Contact us</Button>
       </div>
 
       <SystemVisual />
